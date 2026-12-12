@@ -362,7 +362,8 @@ const EX={
   trimach:D('Máquina de tríceps','machine-triceps-extension','triceps',['triceps'],[],{q:'extension de triceps en maquina'}),
   overhead:D('Extensión sobre la cabeza','cable-overhead-tricep-extension','triceps',['triceps'],[],{q:'extension de triceps en polea por encima de la cabeza'}),
   preacher:D('Curl de bíceps apoyado','preacher-curl','biceps',['biceps'],[],{q:'curl en banco scott'}),
-  legpress:D('Prensa','leg-press','cuadriceps',['quads','glutes'],['hamstrings','adductors'],{q:'prensa de piernas',rest:150,h:'Apunta siempre igual (solo discos, sin la máquina).'}),
+  legpress:D('Prensa','horizontal-leg-press','cuadriceps',['quads','glutes'],['hamstrings','adductors'],{q:'prensa de piernas horizontal',rest:150,h:'Apunta siempre igual (solo discos, sin la máquina).'}),
+  'incline-leg-press':D('Prensa inclinada','leg-press','cuadriceps',['quads','glutes'],['hamstrings','adductors'],{q:'prensa inclinada 45 grados',rest:150,h:'Apunta solo los discos que cargas (sin el carro).'}),
   rdl:D('Peso muerto rumano','romanian-deadlift','femoral',['hamstrings','glutes'],['lowerback','forearms'],{rest:150,h:HB}),
   hipthrust:D('Hip thrust','hip-thrust','gluteo',['glutes'],['hamstrings'],{rest:150,h:HB}),
   legext:D('Extensión de cuádriceps','leg-extension','cuadriceps',['quads'],[],{q:'extension de cuadriceps en maquina'}),
@@ -472,7 +473,7 @@ const ROUT={
   A:{t:'Pecho, hombro y tríceps',it:[{e:'bench',s:4,r:'6-10'},{e:'incdb',s:3,r:'8-12'},{e:'cablefly',s:3,r:'12-15'},{e:'military',s:3,r:'8-12'},{e:'cablelat',s:3,r:'12-15'},{e:'pushdown',s:3,r:'10-15'}]},
   B:{t:'Espalda, bíceps y abdomen',it:[{e:'latpull',s:4,r:'8-12'},{e:'row',s:3,r:'8-12'},{e:'pulldownm',s:3,r:'10-15'},{e:'facepull',s:3,r:'12-20'},{e:'curl',s:3,r:'8-12'},{e:'hammer',s:3,r:'10-15'},{e:'machcurl',s:2,r:'10-15'},{act:'abs'}]},
   C:{t:'Pecho, hombro y tríceps',it:[{e:'chestpress',s:4,r:'8-12'},{e:'pecpolea',s:3,r:'12-15'},{e:'shoulderm',s:3,r:'8-12'},{e:'disco',s:3,r:'12-15'},{e:'trimach',s:3,r:'10-15'},{e:'overhead',s:3,r:'10-15'},{e:'preacher',s:3,r:'10-12'}]},
-  D:{t:'Pierna y espalda',it:[{e:'legpress',s:4,r:'10-12'},{alt:['rdl','hipthrust'],s:3,r:'8-12'},{e:'legext',s:3,r:'10-15'},{e:'legcurl',s:3,r:'10-15'},{e:'machrow',s:3,r:'8-12'},{e:'abd',s:2,r:'12-15'},{e:'add',s:2,r:'12-15'},{e:'calf',s:3,r:'12-20'},{e:'lumbar',s:2,r:'12-15'},{alt:['cablecrunch','plank'],s:3,r:{cablecrunch:'10-15',plank:'30-60 s'}}]}
+  D:{t:'Pierna y espalda',it:[{alt:['legpress','incline-leg-press'],s:4,r:'10-12'},{alt:['rdl','hipthrust'],s:3,r:'8-12'},{e:'legext',s:3,r:'10-15'},{e:'legcurl',s:3,r:'10-15'},{e:'machrow',s:3,r:'8-12'},{e:'abd',s:2,r:'12-15'},{e:'add',s:2,r:'12-15'},{e:'calf',s:3,r:'12-20'},{e:'lumbar',s:2,r:'12-15'},{alt:['cablecrunch','plank'],s:3,r:{cablecrunch:'10-15',plank:'30-60 s'}}]}
 };
 const ORDER=['A','B','C','D'];
 ROUT.K={t:'Cardio',it:[]};
